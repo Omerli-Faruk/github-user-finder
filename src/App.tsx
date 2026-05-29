@@ -45,7 +45,7 @@ export default function App() {
         }
     }
     return (
-        <div className="w-[1920px] h-[1080px] bg-slate-50">
+        <div className="w-screen h-screen bg-slate-300">
             <div className="flex justify-center items-center flex-col gap-y-32">
                 <header>
                     <h1 className="text-xl">Github Developer Finder</h1>
