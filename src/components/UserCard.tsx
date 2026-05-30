@@ -2,7 +2,7 @@ import type {GitHubUser} from '../types/github'
 
 export default function UserCard({user} :{user: GitHubUser}) {
     return (
-        <div className="w-full h-full rounded-xl bg-slate-800 text-white flex m-0 p-8 flex-col items-center justify-center">
+        <div className="w-full h-full rounded-xl bg-slate-800 text-white flex m-0 p-8 flex-col items-center justify-center dark:bg-slate-500 dark:text-black">
             <div className="flex m-2 items-center justify-center flex-row gap-x-5">
                 <div className="flex gap-x-4 flex-row">
                     <img alt="avatar_url" src={user.avatar_url} width="50" height="50" className="rounded-full" />

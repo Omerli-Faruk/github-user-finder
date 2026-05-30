@@ -3,6 +3,7 @@ import Loader from "./components/Loader"
 import UserCard from "./components/UserCard"
 import SearchInput from "./components/SearchInput"
 import type {GitHubUser} from "./types/github";
+import ThemeToggle from "./components/ThemeToggle.tsx";
 
 interface repo {
     id: number;
@@ -45,10 +46,11 @@ export default function App() {
         }
     }
     return (
-        <div className="w-screen h-screen bg-slate-300">
+        <div className="w-screen h-screen bg-slate-300 dark:bg-slate-700">
             <div className="flex justify-center items-center flex-col gap-y-32">
                 <header>
                     <h1 className="text-xl">Github Developer Finder</h1>
+                    <ThemeToggle />
                 </header>
                 <main className="gap-y-5 flex flex-col items-center justify-center">
                     {loading && <Loader/>}
